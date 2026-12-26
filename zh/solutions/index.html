@@ -409,6 +409,17 @@ footer a:hover{color:#7FD3DC}
   .chain.stepchain .step span{font-size:11.5px}
   .soft[style*="padding:36px"]{padding:20px !important}
   .soft[style*="padding:36px"] h3,.soft[style*="padding:36px"] .fine{text-align:center}
+  /* 三列卡网格手机端：改 2 列紧凑卡，压缩竖向长度（文章卡带图除外，保持单列） */
+  .grid3{grid-template-columns:1fr 1fr;gap:12px}
+  .grid3 .card{padding:14px 12px}
+  .grid3 .card h3{font-size:14px}
+  .grid3 .card b{font-size:13px}
+  .grid3 .card p,.grid3 .card .fine{font-size:11.5px}
+  .grid3 .mock{padding:14px 12px}
+  .grid3 .mock b{font-size:13px}
+  .grid3 .mock p{font-size:11.5px}
+  .grid3:has(.art){grid-template-columns:1fr}
+  .grid3 .card:last-child:nth-child(odd),.grid3 .mock:last-child:nth-child(odd){grid-column:1/-1}
 }
 </style>
 <style>#langBtn{cursor:default}#langBtn a{color:inherit;text-decoration:none;opacity:.45}#langBtn a.act{opacity:1;color:var(--teal-text)}</style>
