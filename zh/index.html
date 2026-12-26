@@ -111,6 +111,9 @@ ul.dots li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:
 .hero h1{color:#fff;font-size:46px;max-width:820px}
 .hero h1 em{font-style:normal;color:#7FD3DC}
 .hero .lede{color:#B9CBD6;font-size:18px;max-width:680px;margin:16px 0 32px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.cta-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+.cta-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
 .hero .eq{display:inline-flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:32px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:var(--r2);padding:16px 24px;font-size:14.5px;color:#DDEBF2}
 .hero .eq b{color:#7FD3DC}
 .hero .eq .x{color:#5E88A0;font-weight:800}
@@ -437,8 +440,10 @@ footer a:hover{color:#7FD3DC}
       <span class="eyebrow">SIIT Shenzhen | Malaysia &middot; ASEAN &middot; International</span>
       <h1>Connect Technology. <em>Exchange Opportunities.</em> Empower People. Grow Together.</h1>
       <p class="lede">UNICO ALLIANCE SDN. BHD. brings together digital technology, enterprise solutions, business partnerships, professional networking and education &mdash; our own UNICO Series platform, plus proven technology from SIIT Shenzhen China, delivered and supported locally in Malaysia.</p>
-      <a class="btn btn-t" href="../zh/solutions/">Explore Solutions &rarr;</a>
-      <a class="btn btn-o" style="margin-left:12px;background:transparent;color:#fff;border-color:rgba(255,255,255,.35)" href="../zh/partners/">Become a Partner</a>
+      <div class="cta-row">
+        <a class="btn btn-t" href="../zh/solutions/">Explore Solutions &rarr;</a>
+        <a class="btn btn-o cta-ghost" href="../zh/partners/">Become a Partner</a>
+      </div>
       <div class="eq">SIIT Shenzhen China expertise <span class="x">+</span> Malaysia execution <span class="x">=</span> <b>regional opportunity</b></div>
       <div class="stats">
         <div class="stat"><b>200+</b><span>China technology team members*</span></div>
