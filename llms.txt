@@ -17,11 +17,20 @@ Four connected business divisions:
 - Compliance focus: Malaysian statutory workflows (EPF/KWSP, SOCSO/PERKESO, EIS, PCB/MTD, LHDN filings), MyInvois e-Invoicing, PDPA 2010, ISO 15489/16175 records management.
 - Contact: unico@ua.com · Web: www.ua.com · WhatsApp available.
 
+## Measurable value & key data
+
+- UNICO Employee 360: designed to recover 1 extra productive hour per employee per day — about 200 hours of opportunity per employee per year.
+- Illustrative management capacity value: 5 managers × 2 hours/week × RM35/hour × 52 weeks ≈ RM18,200 per year (about RM1,517 per month) of recovered management capacity. Illustrative only.
+- UNICO CDM SaaS MP HUB: AI/OCR reads delivery orders, supplier invoices and purchase orders, cross-checks every line and runs DO–PO–Invoice three-way matching before payment approval.
+- UNICO eDMS: capture, classify, extract, verify and match documents; aligned to ISO 15489/16175 practices with PDPA 2010 controls.
+- Company identity: Unique Value, Network, Intelligence, Connectivity, Organisational Excellence (U-N-I-C-O).
+- Philosophy: UNICO brings together unique capabilities, business networks, intelligence, connectivity and organisational excellence to help businesses transform the way they operate, collaborate and grow.
+
 ## Site map
 
-- [Home](https://www.ua.com/) — UNICO ALLIANCE | Workforce Performance, CDM SaaS & Document Software Malaysia
+- [Home](https://www.ua.com/) — UNICO ALLIANCE | Workforce, CDM & Document Software Malaysia
 - [Solutions](https://www.ua.com/solutions/) — Custom Software & AI Solutions | UNICO ALLIANCE Malaysia
-- [Products](https://www.ua.com/products/) — The UNICO Series: Employee 360, CDM SaaS, eDMS, OCR & AI Automation
+- [Products](https://www.ua.com/products/) — UNICO Series: Employee 360, CDM SaaS, eDMS & OCR Automation
 - [Industries](https://www.ua.com/industries/) — Industry Software Solutions Malaysia | UNICO ALLIANCE
 - [Partners](https://www.ua.com/partners/) — Partner & Reseller Programme Malaysia | UNICO ALLIANCE
 - [Academy](https://www.ua.com/academy/) — Courses, Corporate Training & UNICO Talks | UNICO ALLIANCE
