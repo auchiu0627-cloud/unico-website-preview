@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.ua.com/sitemap.xml
+Sitemap: https://www.unicoalliance.com/sitemap.xml
